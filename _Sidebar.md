@@ -1,4 +1,4 @@
 # Headers
 
 [<exptl/algorithm>](https://github.com/luizffgv/exptl/wiki/algorithm)  
-<exptl/functional>
+[<exptl/functional>](https://github.com/luizffgv/exptl/wiki/functional)
