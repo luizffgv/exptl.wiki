@@ -18,10 +18,10 @@ Wraps around a callable object to provide function composition.
 #### (constructor)
 
 ```cpp
-composable(Fn fn)
+composable(Fn fn);
 ```
 
-Creates a `composable` wrapping the callable `fn`.
+Creates a `composable<Fn>` wrapping the callable `fn`.
 
 #### `operator+`
 
